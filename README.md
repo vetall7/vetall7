@@ -3,10 +3,10 @@
 
 
 - 🔭 I’m currently working on:
-  * Building works management system - A real-life project aims to develop a system that will help my father track various building materials and tools distributed across different construction projects.
-  * Monitoring and analysis of network traffic using an FPGA – A collaborative group project guided by mentors from Intel and Adtran.
+  * STES – Student Task Evaluation System: A scalable platform for automating the assessment of programming assignments at universities, reducing manual workload for educators and providing instant feedback for students.
+  * Medfast – Hospital Management System: A cloud-based system that digitizes hospital workflows such as patient record management and appointment scheduling, enhancing efficiency and care quality through secure, scalable architecture with Spring Boot and AWS.
 
-- 🌱 I’m currently learning **Kubernetes, AWS, Domain Driven Design, FPGA**
+- 🌱 I’m currently learning **Kubernetes, AWS, Domain Driven Design, ASP.NET Core**
 
 - 📫 How to reach me **shapovalovvit0@gmail.com**
 
